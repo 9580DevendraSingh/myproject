@@ -1,0 +1,129 @@
+
+
+/* Container styling */
+.job-form-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px 25px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Heading */
+.job-form-container h2 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #000;
+}
+
+/* Tab switch buttons */
+.tab-switch {
+  display: flex;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+.tab-switch button {
+  flex: 1;
+  padding: 10px 0;
+  border: none;
+  background: white;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  color: black;
+  transition: 0.3s ease;
+}
+
+.tab-switch .active {
+  background: linear-gradient(to right, #0072ff, #0053b8);
+  color: white;
+  border-radius: 12px;
+}
+
+/* Form */
+.job-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.form-field label {
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.form-field input {
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.form-field input:focus {
+  border-color: #0072ff;
+}
+
+/* Submit Button */
+.job-form button[type="submit"] {
+  background: linear-gradient(to right, #0072ff, #0053b8);
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-weight: 600;
+}
+
+.job-form button[type="submit"]:hover {
+  background: linear-gradient(to right, #0053b8, #003c91);
+}
+
+/* -------------------- */
+/* ✅ Responsive Design */
+/* -------------------- */
+@media (max-width: 480px) {
+  .job-form-container {
+    margin: 30px 15px;
+    padding: 25px 15px;
+  }
+
+  .job-form-container h2 {
+    font-size: 24px;
+  }
+
+  .tab-switch button {
+    font-size: 14px;
+    padding: 8px 0;
+  }
+
+  .form-field input {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .job-form button[type="submit"] {
+    padding: 10px;
+    font-size: 15px;
+  }
+}

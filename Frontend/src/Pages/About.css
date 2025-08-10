@@ -1,0 +1,95 @@
+.about-page {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+  padding: 6rem 2rem 4rem;
+}
+
+.about-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 3rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.about-title {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #7a0019;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.about-content {
+  color: #555;
+}
+
+.about-intro {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.company-name {
+  font-weight: 600;
+  color: #7a0019;
+}
+
+.about-description {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 3rem;
+}
+
+.about-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.about-card {
+  background-color: #f8f9fa;
+  padding: 2rem;
+  border-radius: 8px;
+  border-left: 4px solid #7a0019;
+}
+
+.card-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #7a0019;
+  margin-bottom: 1rem;
+}
+
+.card-text {
+  color: #666;
+  line-height: 1.6;
+}
+
+.values-list {
+  color: #666;
+  line-height: 1.8;
+  padding-left: 0;
+  list-style: none;
+}
+
+.values-list li {
+  margin-bottom: 0.5rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-cards {
+    grid-template-columns: 1fr;
+  }
+  
+  .about-title {
+    font-size: 2.5rem;
+  }
+  
+  .about-container {
+    padding: 2rem;
+  }
+}

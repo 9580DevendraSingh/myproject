@@ -1,0 +1,35 @@
+/* ========== Contact Table Styling ========== */
+table {
+  width: 100%;
+  background-color: #fff;
+  color: #333;
+  font-size: 1rem;
+  border-collapse: collapse;
+  margin-top: 2rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+th, td {
+  text-align: left;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+}
+
+thead {
+  background-color: #f5f5f5;
+  font-weight: bold;
+  color: #444;
+}
+
+tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+/* Optional: Responsive Scroll */
+@media (max-width: 768px) {
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}

@@ -1,0 +1,14 @@
+/* General Styles */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* App.css */
+.App {
+  min-height: 100vh;
+}
